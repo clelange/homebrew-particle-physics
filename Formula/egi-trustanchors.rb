@@ -2,8 +2,8 @@ class EgiTrustanchors < Formula
   desc "CA certificates from EGI EUGridPMA"
   homepage "https://repository.egi.eu/sw/production/cas/1/current/"
   url "http://repository.egi.eu/sw/production/cas/1/current/tgz/igtf-preinstalled-bundle-classic.tar.gz"
-  sha256 "0000dc417a5064055862bc134237683bff5cb5de6caaa2ce5402b0bffeda819b"
-  version "1.148-1"
+  sha256 "fc5e5cc2f56d7efee6156e5eeabdee3fc35385bd6a62080b461411b1350b05f7"
+  version "1.149-1"
 
   def install
     (prefix/"etc/grid-security-emi/certificates").mkpath
