@@ -1,8 +1,8 @@
 class OsgCaCertificates < Formula
   desc "CA certificates from the Open Science Grid"
   homepage "https://repo.opensciencegrid.org/cadist/"
-  url "http://repo.opensciencegrid.org/cadist/1.148IGTFNEW/osg-certificates-1.148IGTFNEW.tar.gz"
-  sha256 "e95262d37ceae3b65289fb07d2dc19739616a3829d77c4479f9f68fe2abeac3c"
+  url "http://repo.opensciencegrid.org/cadist/1.149IGTFNEW/osg-certificates-1.149IGTFNEW.tar.gz"
+  sha256 "d765dec1fbaa8088c0c15e514d19039dbbf09577541a42d325572d401c2f102b"
 
   def install
     # Create directories
